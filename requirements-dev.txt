@@ -6,6 +6,6 @@ coverage~=7.6
 pytest-cov~=5.0
 python-semantic-release~=9.9
 build~=1.2
-bandit~=1.7
+bandit~=1.8
 pip-audit~=2.7
 cyclonedx-bom~=4.6
